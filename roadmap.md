@@ -22,6 +22,7 @@ The old name "fenics-app" was meant to attract and collect other projects under 
 
 # Development process
 - PR reviews
+- doc strings
 
 # Coming up
 - fenicsx/dolfinx
