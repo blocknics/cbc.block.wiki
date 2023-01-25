@@ -1,6 +1,10 @@
 # Migrate to github
 Because github is more familiar to developers, easier to get people to contribute
 
+### Package name
+
+*cbc.block* is a bit unfortunate due to the more popular CBC acronym (Cipher Block Chaining). Still, I think it would be inconvenient to change it now. Google "cbc.block" gives unrelated answers, but "fenics block" gets cbc.block as top result.
+
 ### Organization name (on github)
 The old name "fenics-app" was meant to attract and collect other projects under the same umbrella. This never happened. Still, it's nice to have an official org (team) name rather than being under a personal account.
 - Could use the https://github.com/simula/
