@@ -23,6 +23,7 @@ The old name "fenics-app" was meant to attract and collect other projects under 
   - python support (suggest: 3.8+)
   - mpi support (yes/no, if yes: mark unsupported parts)
   - native trilinos support (yes/no)
+- maybe fix some unfortunate design errors (like allowing plain scalars as blocks, which cause unnecessary complexity)
 
 # Development process
 - PR reviews
